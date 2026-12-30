@@ -1,0 +1,5 @@
+*.ex5
+*.log
+*.set
+.DS_Store
+Thumbs.db
